@@ -312,6 +312,7 @@
                 <div class="loading"><span class="spinner2"></span>Loading reviews...
                 </div>
             </div>
+            <div id="reviewbottom"></div>
         </div>
     </main>
 
@@ -444,6 +445,7 @@
                     alert("Thank you for your review! It has been submitted successfully.");
                     reviewForm.reset();
                     fetchReviews();
+                    window.location.href = "#reviewbottom";
                 }
             } catch (error) {
                 console.error('Error posting review:', error);
