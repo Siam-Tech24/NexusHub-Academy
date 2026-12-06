@@ -13,12 +13,12 @@ header {
 }
 
 @keyframes header_glow {
-    from{
+    from {
         border-bottom: 3px solid rgba(38, 180, 216, 0);
         box-shadow: 0 8px 6px -6px rgba(38, 180, 216, 0);
     }
 
-    to{
+    to {
         border-bottom: 3px solid rgba(38, 180, 216, 1);
         box-shadow: 0 8px 6px -6px rgba(38, 180, 216, 1);
     }
@@ -27,7 +27,7 @@ header {
 
 
 
-.logo_container{
+.logo_container {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -35,7 +35,7 @@ header {
     flex-wrap: nowrap;
 }
 
-.logo_container h1{
+.logo_container h1 {
     display: flex;
     gap: 5px;
     flex-wrap: wrap;
@@ -43,11 +43,11 @@ header {
 }
 
 
-.logo_container h1 span{
+.logo_container h1 span {
     color: rgb(38, 180, 216)
 }
 
-.logo_container img{
+.logo_container img {
     height: auto;
     width: 50px;
 }
@@ -130,4 +130,23 @@ header nav {
 
 .current_site {
     text-decoration: underline;
+}
+
+
+.bottom_header {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    height: 60px;
+    z-index: 85;
+}
+
+.bottom_header img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+footer{
+    padding-bottom: 65px;
 }
